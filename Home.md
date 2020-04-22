@@ -1,26 +1,59 @@
-Team Project: Gstore
+Gstore: Mobile Programming Team Project
 ===
+<img src="https://www.gachon.ac.kr/images/introduce/emblem-blue.jpg" width="150px" height="150px" title="Gachon University"></img><br/>
 Gachon university software department 2020 mobile programming team project.   
 Learn to use Android Studio and Github.
-## 1. Purpose
+
+## 1. Title
+
 Gmoney is a local currency in gyeonggi-do province.   
-Easily find a store or location that you can use your gmoney.     
+Gstore will be an app that gives you locations of gmoney franchise stores. 
+
+## 2. Team member information
+
+Student_ID|Name|Email
+----|----|----|
+201533669|Jeong Dongyoon|rltjq1002@naver.com
+201534103|Ha Sunghyeok|hays39@naver.com
+201635827|Oh Taeho|dhxogh123123@naver.com
+201635839|Rhee Euro|eurohand@naver.com
   
-## 2. Development
-### 2.1 Tools
+## 3. Brief description
+
+Display the list of affiliated stores on the map to make it easier to see and find at a glance.   
+
+## 4. Contents
+
+<img src="http://gmoney.or.kr/commons/main/images/global/title.png"  height="30px" title="Gmoney"></img><br/>
+
+## 5. Key features
+
+There's gmoney app already, but gmoney app gives you only lists of affiliated stores.   
+So, gmoney users have difficulty finding affiliated stores.   
+
+## 6. Required technologies for implementation
+
+### 6.1 Tools
 * Android Studio: we make an android app(apk) using android studio.
-* Github: we use GitHub for collaboration with team member   
+* Github: we use GitHub for collaboration with team members   
 
-### 2.2 API
-* Open API: We will use gyenggi-do local currency open API provided by public data portal.
-* Map API : using map API for displaying location you can use gmoney.   
+### 6.2 API
+* Open API: We will use gyenggi-do local currency open API provided by the public data portal.
+* Map API: using map API for displaying location you can use gmoney.   
 
-## 3. Team member
+## 7. Primary  responsibility for parts
 
-Student_ID|Name|Email|Role
-----|----|----|----|
-201533669|Jeong Dongyoon|rltjq1002@naver.com|Coding
-201534103 |Ha Sunghyeok|hays39@naver.com|Coding
-201635827|Oh Taeho|dhxogh123123@naver.com|Coding
-201635839|Rhee Euro|eurohand@naver.com|Coding
+Name|Role
+----|----
+Jeong Dongyoon|UI & Design
+Ha Sunghyeok|Open API & Map
+Oh Taeho|Android development
+Rhee Euro|Manage Process & Github
+
+## 8. Timeline
+
+
+
+
+
 
