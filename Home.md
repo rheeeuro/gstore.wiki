@@ -52,7 +52,13 @@ Rhee Euro|Manage Process & Github
 
 ## 8. Timeline
 
-
+Week|April 4th|May 1st|May 2nd|May 3rd|May 4th|June 1st|June 2nd|Junr 3rd|June 4th
+----|----|----|----|----|----|----|----|----|----
+Open API(Parsing)|O|O|O| | | | | |
+Map API| |O|O|O| | | | | 
+XML(UI)|O|O|O|O|O|O| | | 
+Logic| | | | |O|O|O|O| 
+Refactoring| | | |O|O| | |O|O
 
 
 
