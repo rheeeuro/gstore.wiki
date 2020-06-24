@@ -62,7 +62,5 @@ Refactoring| | | |O|O| | |O|O
 
 ## 9. Trailer
 
-[<img src="https://img.youtube.com/vi/37l7wXCGJcQ/maxresdefault.jpg" width="50%">](https://youtu.be/37l7wXCGJcQ)
-
-
+[<img src="https://user-images.githubusercontent.com/47638660/85568242-7abab100-b66c-11ea-8136-0d399a3ecae8.png" width="50%">](https://youtu.be/37l7wXCGJcQ)
 
