@@ -1,5 +1,10 @@
 Gstore: Mobile Programming Team Project
 ===
+## Trailer
+
+[<img src="https://user-images.githubusercontent.com/47638660/85568242-7abab100-b66c-11ea-8136-0d399a3ecae8.png" width="50%">](https://youtu.be/37l7wXCGJcQ)
+
+
 <img src="https://www.gachon.ac.kr/images/introduce/emblem-blue.jpg" width="150px" height="150px" title="Gachon University"></img><br/>
 Gachon university software department 2020 mobile programming team project.   
 Learn to use Android Studio and Github.
@@ -60,7 +65,4 @@ XML(UI)|O|O|O|O|O|O| | |
 Logic| | | | |O|O|O|O| 
 Refactoring| | | |O|O| | |O|O
 
-## 9. Trailer
-
-[<img src="https://user-images.githubusercontent.com/47638660/85568242-7abab100-b66c-11ea-8136-0d399a3ecae8.png" width="50%">](https://youtu.be/37l7wXCGJcQ)
 
